@@ -1,21 +1,21 @@
 # Openchs ihmp wiki page
 
-## Reports
+# Reports
 
 
- ### 1. Census Report for IHMP
+ ## Census Report for IHMP
 **Context / Purpose of the report:** This report is used to have a broad understanding of how the program is improving the KPIs of that area or currently what is the status of various health parameters in that area.
 
 **Title / Metabase Question name**: Census Report for IHMP
 
-**Columns**: 
-> Indicator - Actual question asked
+**Columns (along with logic for columns except for the basic ones)**: 
 
-> Actual - Actual value
-
-> Expected - Expected value
-
-> % Covered Actual Vs Expected - % value 
+|Column|Info|
+|:--------|-----|
+|Indicator | Actual question asked|
+|Actual | Actual value|
+|Expected|Expected value|
+|% Covered Actual Vs Expected| Percentage value of Actual and Expected|
 
 **Filters**: PHC, Subcenter, Village, Name of ASHA, Filter between two dates
 
@@ -24,7 +24,7 @@
 
 
 
- ### 2. List of Post natal Mothers
+ ## List of Post natal Mothers
 **Context / Purpose of the report** : 
 
 **Title / Metabase Question name**: List of Post natal Mothers
@@ -32,51 +32,47 @@
 **Criteria / Logic for data**: List of women with the delivery form filled and delivery date <= 48 days 
 
 **Columns (along with logic for columns except for the basic ones)**: 
-> PHC - Name of the PHC
 
-> Subcenter - Name of the Subcenter
-
-> Village - Name of the Village
-
-> ASHA - Name of the Asha
-
-> Name of Women – Name of the Women from Individual reg form
-
-> House number – Household number from Individual reg form
-
-> date of delivery – Date of delivery from the Delivery form
-
-> Where delivered – Place of delivery from the Delivery form.
-
-> No of home visits done by ANM – Number from recent mother PNC form
-
-> No of Visits by ASHA- Number of PNC encounters done
-
-> Any postnatal complication – from recent mother PNC form (If any question has identified any complication from Danger sign Section)
-
-> Taken treatment for complication – from recent mother PNC form (from treatment for postnatal complication section)
+|Column|Info|
+|:--------|-----|
+|PHC | Name of the PHC|
+|Subcenter | Name of the Subcenter|
+|Village | Name of the Village|
+|ASHA | Name of the Asha|
+|Name of Women | Name of the Women from Individual reg form|
+|House number | Household number from Individual reg form|
+|date of delivery | Date of delivery from the Delivery form|
+|Where delivered | Place of delivery from the Delivery form|
+|No of home visits done by ANM | Number from recent mother PNC form|
+|No of Visits by ASHA| Number of PNC encounters done|
+|Any postnatal complication | from recent mother PNC form (If any question has identified any complication from Danger sign Section)|
+|Taken treatment for complication | from recent mother PNC form (from treatment for postnatal complication section)|
 
 **Filters**: PHC, Subcenter, Village, ASHA, Filter between two dates
 
-
-
-
- ### 3. List of the women who missed monthly periods
+ # List of the women who missed monthly periods
 **Context / Purpose of the report**: This report should have the list of all the women who have missed their periods in the given date range. 
 
 **Title / Metabase Question name**: List of the women who missed monthly periods
 
 **Criteria / Logic for data**: If the answer of question `Whether missed monthly periods` of *Monthly needs assessment* Form = YES
 
-**Columns**:  PHC, Subcenter, Village, ASHA, Name of Woman, Household Number, Remarks
+**Columns**: 
 
-**Filters**: PHC, Subcenter, Village, ASHA. filter between two dates on need assessment encounter date(by default show the data of current month)
+|Column|Info|
+|:--------|-----|
+|PHC | Name of the PHC|
+|Subcenter | Name of the Subcenter|
+|Village | Name of the Village|
+|ASHA | Name of the Asha|
+|Name of Women | Name of the Women from Individual reg form|
+|House number | Household number from Individual reg form|
+|Remarks|Empty column|
+
+**Filters**: PHC, Subcenter, Village, ASHA. filter between two dates on need assessment encounter date
 
 
-
-
-
- ### 4. List of Women with RTI Symptoms
+ # List of Women with RTI Symptoms
 **Context / Purpose of the report** : Show the list of Women with any kind of RTI symptoms.
 
 **Title / Metabase Question name** :  List of Women with RTI Symptoms
@@ -84,63 +80,49 @@
 **Criteria / Logic for data** :  If question 1 in the section- RTI symptoms of “Need assessment form”  = any syamptoms i.e “None” not selected.
 
 **Columns (along with logic for columns except the basic ones)**: 
-> PHC - Name of the PHC
 
-> Subcenter - Name of the Subcenter
+|Column|Info|
+|:--------|-----|
+|PHC | Name of the PHC|
+|Subcenter | Name of the Subcenter|
+|Village | Name of the Village|
+|ASHA | Name of the Asha|
+|Name of Women | Name of the Women from Individual reg form|
+|House number | Household number from Individual reg form|
+|RTI symptom reported | Symptoms of RTI|
+|Taken treatment for RTI | Whether any treatment taken|
+|Cured | Whether cured by the treatment|
+|Remarks | Empty column|
 
-> Village - Name of the Village
-
-> ASHA - Name of the Asha
-
-> Name of Women – Name of the Women from Individual reg form
-
-> House number – Household number from Individual reg form
-
-> RTI symptom reported - Symptoms of RTI
-
-> Taken treatment for RTI - Whether any treatment taken
-
-> Cured - Whether cured by the treatment
-
-> Remarks - Any remarks
-
-**Filters **: PHC, Subcenter, Village, ASHA, Filter between two dates
+**Filters**: PHC, Subcenter, Village, ASHA, Filter between two dates
 
 
+ # List of the women and their FP Status
+**Context / Purpose of the report**: To get the list of all the women eligible for Family Planing
 
+**Title / Metabase Question name**: List of Women and their Family Planing status.
 
-
- ### 5. List of the women and their FP Status
-**Context / Purpose of the report**: To get the list of all the women eligible for FP (User)
-
-**Title / Metabase Question name**: List of Women and their FP status.
-
-**Criteria / Logic for data **:  List of all the women with family planning section asked in monthly need assessment form. 
+**Criteria / Logic for data**:  List of all the women with family planning section asked in monthly need assessment form. 
 
 **Columns (along with logic for columns except the basic ones)** :
 
-PHC, Subcenter, Village, ASHA – List of PHC, Subcenter, Village and ASHA.
+|Column|Info|
+|:--------|-----|
+|PHC | Name of the PHC|
+|Subcenter | Name of the Subcenter|
+|Village | Name of the Village|
+|ASHA | Name of the Asha|
+|Name of Women | Name of the Women from Individual reg form|
+|House number | Household number from Individual reg form|
+|Current Status | User/Non-User/Desire to use (from monthly need assessment form – recent visit)|
+|Family Method used by woman | from monthly need assessment form – recent visit (In case current status  – User)
+|FP method desire to use | from monthly need assessment form – recent visit (In case current status  – Desire to Use) (Answer to question ‘What FP method would she like to use?’)|
+|Duration of Use (Months) | Answer of question 3 from monthly need assessment form – recent visit (In case current status  – User)|
+|No of Children - Girl | Enrolment form of EC|
+|No of Children - Boy | Enrolment form of EC|
+|date of last pregnancy outcome | Enrolment form of EC|
+|Remarks | Empty column|
 
-Name of Woman  – From registration form.
-
-House Number – from registration form.
-
-Current Status – User/Non-User/Desire to use (from monthly need assessment form – recent visit).
-
-Family Method used by woman – from monthly need assessment form – recent visit (In case current status  – User)
-
-FP method desire to use – from monthly need assessment form – recent visit (In case current status  – Desire to Use) (Answer to question ‘What FP method would she like to use?’)
-
-Duration of Use (Months) – Answer of question 3 from monthly need assessment form – recent visit (In case current status  – User)
-
-No of Children – Girl – Enrolment form of EC
-
-No of Children – Boy – Enrolment form of EC
-
-date of last pregnancy outcome – Enrolment form of EC
-
-Remarks – Empty column.
-
-**Filters** : PHC, Subcenter, Village/Slum, ASHA. filter between two dates on need assessment encounter date (by default show the data of current month), Current status (filter by:- User, desire to use, Non-User)
+**Filters** : PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date, Current status
 
 
