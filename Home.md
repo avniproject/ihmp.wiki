@@ -1,7 +1,15 @@
 # Openchs ihmp wiki page
 
 # Reports
+**1.** [Census Report for IHMP](https://github.com/OpenCHS/ihmp/wiki#census-report-for-ihmp)
 
+**2.** [List of Post natal Mothers](https://github.com/OpenCHS/ihmp/wiki#list-of-post-natal-mothers)
+
+**3.** [List of the women who missed monthly periods](https://github.com/OpenCHS/ihmp/wiki#list-of-the-women-who-missed-monthly-periods)
+
+**4.** [List of Women with RTI Symptoms](https://github.com/OpenCHS/ihmp/wiki#list-of-women-with-rti-symptoms)
+
+**5.** [List of the women and their FP Status](https://github.com/OpenCHS/ihmp/wiki#list-of-the-women-and-their-fp-status)
 
  ## Census Report for IHMP
 **Context / Purpose of the report:** This report is used to have a broad understanding of how the program is improving the KPIs of that area or currently what is the status of various health parameters in that area.
