@@ -77,15 +77,34 @@
 
 
  ### 4. List of Women with RTI Symptoms
-**Context / Purpose of the report** : 
+**Context / Purpose of the report** : Show the list of Women with any kind of RTI symptoms.
 
 **Title / Metabase Question name** :  List of Women with RTI Symptoms
 
 **Criteria / Logic for data** :  If question 1 in the section- RTI symptoms of “Need assessment form”  = any syamptoms i.e “None” not selected.
 
-**Columns (along with logic for columns except the basic ones)**: PHC, Subcenter, Village, ASHA, Name of woman, House Number, RTI symptom reported, Taken treatment for RTI, Cured, Remarks
+**Columns (along with logic for columns except the basic ones)**: 
+> PHC - Name of the PHC
 
-**Filters **: PHC, Subcenter, Village, ASHA. filter between two dates (by default show the data of current month)
+> Subcenter - Name of the Subcenter
+
+> Village - Name of the Village
+
+> ASHA - Name of the Asha
+
+> Name of Women – Name of the Women from Individual reg form
+
+> House number – Household number from Individual reg form
+
+> RTI symptom reported - Symptoms of RTI
+
+> Taken treatment for RTI - Whether any treatment taken
+
+> Cured - Whether cured by the treatment
+
+> Remarks - Any remarks
+
+**Filters **: PHC, Subcenter, Village, ASHA, Filter between two dates
 
 
 
