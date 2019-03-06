@@ -22,20 +22,21 @@
 
 |Column|Info|
 |:--------|-----|
-|Indicator | Various indicators that needs to be tracked for a given population in a given time range|
+|Indicator | Various indicators that need to be tracked for a given population in a given time range|
 |Actual | Actual Number of the given indicator in the area in a given date range|
 |Expected|Expected Number for that indicator in the area in a given date range (Mainly that is calculated based on the population)|
 |% Covered Actual Vs Expected| Percentage Coverage for each indicator in that area. % is calculated as ((Actual/Expected)*100)|
 
-**Filters:** PHC, Subcenter, Village, Name of ASHA, Filter between two dates
+**Filters:** PHC, Subcenter, Village, Name of ASHA, Filter between two dates 
+                    (By default It will show the total Numbers irrespective of the time and area)
 
-**Logic for data:** The report uses aggregation per column and union for each rows.
+**Logic for data:** The report Calculate all the indicator individually and then all the indicators are put together. Voided Individuals will not be calculated.
 
 
- ## List of Post natal Mothers
-**Purpose of the report:** This list shows all the post natal mothers in that area in the selected date range.
+ ## List of Post-natal Mothers
+**Purpose of the report:** This list shows all the post-natal mothers in that area in the selected date range.
 
-**Title of report in the Metabase:** List of Post natal Mothers
+**Title of the report in the Metabase:** List of Post-natal Mothers
 
 **Logic for data:** List of women with the delivery form filled and delivery date <= 48 days 
 
@@ -49,14 +50,14 @@
 |ASHA | Name of the Asha|
 |Name of Women | Name of the Women from Individual reg form|
 |House number | Household number from Individual reg form|
-|date of delivery | Date of delivery from the Delivery form|
-|Where delivered | Place of delivery from the Delivery form|
-|No of home visits done by ANM | Number from recent mother PNC form|
-|No of Visits by ASHA| Number of PNC encounters done|
+|date of delivery | Date of delivery that is captured in the delivery form of pregnancy program|
+|Where delivered | Place of delivery that is captured in the delivery form of pregnancy program|
+|No of home visits done by ANM | Number of visits that ANM has given to that women during the PNC. This Number will come from the recent PNC encounter.|
+|No of Visits by ASHA| Number of PNC encounters done by ASHA|
 |Any postnatal complication | from recent mother PNC form (If any question has identified any complication from Danger sign Section)|
-|Taken treatment for complication | from recent mother PNC form (from treatment for postnatal complication section)|
+|Taken treatment for complication | If there is any complication to the mother during PNC period then whether she has taken any treatment for that. The Value (Yes/No) will come in this column.|
 
-**Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates
+**Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates (Untill unless user will apply the date filters, data will not be shown)
 
  # List of the women who missed monthly periods
 **Purpose of the report:** This report should have the list of all the women who have missed their periods in the given date range. 
