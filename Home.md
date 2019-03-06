@@ -130,7 +130,7 @@
 |No of Children - Girl | Enrolment form of EC|
 |No of Children - Boy | Enrolment form of EC|
 |date of last pregnancy outcome | Enrolment form of EC|
-|Remarks | Empty column|
+|Remarks | Empty column (User can put any remark in this column)|
 
 **Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date, Current status
 
@@ -159,8 +159,8 @@
 |Number of IFA consumed | SUM of all the IFA consumed from IFA consumed section of all previous “ASHA ANC” form.|
 |Any antenatal complication| From latest ASHA ANC form Pregnancy complication if question `Pregnancy complications` is other than NONE|
 |Taken treatment for complication| from latest ASHA ANC form Pregnancy complication answer of question `Whether antenatal examination done`|
-|Remarks | Empty column|
+|Remarks | Empty column (User can put any remark in this column)|
 
-**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date
+**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates 
 
 
