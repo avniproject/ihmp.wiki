@@ -81,11 +81,11 @@
 
 
  # List of Women with RTI Symptoms
-**Context / Purpose of the report** : Show the list of Women with any kind of RTI symptoms.
+**Purpose of the report** : Show the list of Women with any kind of RTI symptoms.
 
-**Title / Metabase Question name** :  List of Women with RTI Symptoms
+**Title of the Report in Metabase** :  List of Women with RTI Symptoms
 
-**Criteria / Logic for data** :  If question 1 in the section- RTI symptoms of “Need assessment form”  = any syamptoms i.e “None” not selected.
+**Logic for the data** : If woman has reported any RTI symptom during the monthly need assessment form (monthly visit), then the woman will show in the list. (We will consider the latest Monthly visit during the date range selected)
 
 **Columns (along with logic for columns except the basic ones)**: 
 
