@@ -132,7 +132,7 @@
 |date of last pregnancy outcome | Enrolment form of EC|
 |Remarks | Empty column (User can put any remark in this column)|
 
-**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date, Current status
+**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates 
 
 
  # List of Pregnant Women
@@ -162,5 +162,3 @@
 |Remarks | Empty column (User can put any remark in this column)|
 
 **Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates 
-
-
