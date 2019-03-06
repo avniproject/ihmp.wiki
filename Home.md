@@ -16,7 +16,7 @@
 ## Census Report for IHMP
 **Purpose of the report:** This report is used to have a broad understanding of how the program is improving the KPIs of that area or currently what is the status of various health parameters in that area.
 
-**Title of Report in Metabase**: Census Report for IHMP
+**Title of Report in Metabase**: [Census Report for IHMP](https://reporting.openchs.org/question/304)
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
@@ -36,7 +36,7 @@
  ## List of Post-natal Mothers
 **Purpose of the report:** This list shows all the post-natal mothers in that area in the selected date range.
 
-**Title of the report in the Metabase:** List of Post-natal Mothers
+**Title of the report in the Metabase:** [List of Post-natal mothers](https://reporting.openchs.org/question/309)
 
 **Logic for data:** List of women with the delivery form filled and delivery date <= 48 days 
 
@@ -48,8 +48,8 @@
 |Subcenter | Name of the Subcenter|
 |Village | Name of the Village|
 |ASHA | Name of the Asha|
-|Name of Women | Name of the Women from Individual reg form|
-|House number | Household number from Individual reg form|
+|Name of Women | Name of the Woman |
+|House number | Household number of Woman|
 |date of delivery | Date of delivery that is captured in the delivery form of pregnancy program|
 |Where delivered | Place of delivery that is captured in the delivery form of pregnancy program|
 |No of home visits done by ANM | Number of visits that ANM has given to that women during the PNC. This Number will come from the recent PNC encounter.|
@@ -64,7 +64,7 @@
 
 **Title of the Report in Metabase:** List of the women who missed monthly periods
 
-**Logic for data:** If the answer of question `Whether missed monthly periods` of *Monthly needs assessment* Form = YES
+**Logic for data:** If the answer of question `Whether missed monthly periods` of *Monthly needs assessment* Form = YES. (We will consider the latest Monthly visit during the date range selected)
 
 **Columns (along with logic for columns except the basic ones)**: 
 
@@ -74,9 +74,9 @@
 |Subcenter | Name of the Subcenter|
 |Village | Name of the Village|
 |ASHA | Name of the Asha|
-|Name of Women | Name of the Women from Individual reg form|
-|House number | Household number from Individual reg form|
-|Remarks|Empty column|
+|Name of Women | Name of the Woman|
+|House number | Household number of the Woman|
+|Remarks|Empty column (User can put any remark in this column)|
 
 **Filters:** PHC, Subcenter, Village, ASHA. filter between two dates on need assessment encounter date
 
