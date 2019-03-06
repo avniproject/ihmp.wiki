@@ -35,11 +35,11 @@
 
 
  ## List of Post natal Mothers
-**Purpose of the report** : 
+**Purpose of the report** : This list shows all the post natal mothers in that area in the selected date range.
 
-**Title / Metabase Question name**: List of Post natal Mothers
+**Title of report in the Metabase**: List of Post natal Mothers
 
-**Criteria / Logic for data**: List of women with the delivery form filled and delivery date <= 48 days 
+**Logic for data**: List of women with the delivery form filled and delivery date <= 48 days 
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
