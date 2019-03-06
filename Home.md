@@ -23,7 +23,7 @@
 |Column|Info|
 |:--------|-----|
 |Indicator | Actual question asked|
-|Actual | Actual value|
+|Actual | Actual Number of the given indicator in the area in a given date range|
 |Expected|Expected value|
 |% Covered Actual Vs Expected| Percentage value of Actual and Expected|
 
