@@ -38,7 +38,7 @@
 
 **Title of the report in the Metabase:** [List of Post-natal mothers](https://reporting.openchs.org/question/309)
 
-**Logic for data:** List of women with the delivery form filled and delivery date <= 48 days. Women who are exited from the program will not be there in the list.
+**Logic for data:** List of women with the delivery form filled and delivery date <= 48 days. Women who are exited from the program will not be there in the list.  
 
 **Columns (along with logic for columns except for the basic ones):**
 
@@ -139,7 +139,7 @@
 
 **Title of the report in Metabase**: [List of Pregnant Women.](https://reporting.openchs.org/question/312)
 
-**Logic for data:** All the women enrolled in the pregnancy program and pregnancy outcome encounter (Delivery/Abortion) is not done. Women who are exited from the program will not be there in the list.
+**Logic for data:** All the women enrolled in the pregnancy program and pregnancy outcome encounter (Delivery/Abortion) is not done. Women who are exited from the program will not be there in the list. 
 
 **Columns (along with logic for columns except the basic ones)** :
 
