@@ -29,17 +29,17 @@
 
 **Filters**: PHC, Subcenter, Village, Name of ASHA, Filter between two dates
 
-**Logic for data**: The report uses aggregation per column and union for each rows.
+**Logic for data:** The report uses aggregation per column and union for each rows.
 
 
 
 
  ## List of Post natal Mothers
-**Purpose of the report** : This list shows all the post natal mothers in that area in the selected date range.
+**Purpose of the report:** This list shows all the post natal mothers in that area in the selected date range.
 
-**Title of report in the Metabase**: List of Post natal Mothers
+**Title of report in the Metabase:** List of Post natal Mothers
 
-**Logic for data**: List of women with the delivery form filled and delivery date <= 48 days 
+**Logic for data:** List of women with the delivery form filled and delivery date <= 48 days 
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
@@ -58,16 +58,16 @@
 |Any postnatal complication | from recent mother PNC form (If any question has identified any complication from Danger sign Section)|
 |Taken treatment for complication | from recent mother PNC form (from treatment for postnatal complication section)|
 
-**Filters**: PHC, Subcenter, Village, ASHA, Filter between two dates
+**Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates
 
  # List of the women who missed monthly periods
-**Context / Purpose of the report**: This report should have the list of all the women who have missed their periods in the given date range. 
+**Context / Purpose of the report:** This report should have the list of all the women who have missed their periods in the given date range. 
 
-**Title / Metabase Question name**: List of the women who missed monthly periods
+**Title of the Report in Metabase:** List of the women who missed monthly periods
 
-**Criteria / Logic for data**: If the answer of question `Whether missed monthly periods` of *Monthly needs assessment* Form = YES
+**Logic for data:** If the answer of question `Whether missed monthly periods` of *Monthly needs assessment* Form = YES
 
-**Columns**: 
+**Columns:**
 
 |Column|Info|
 |:--------|-----|
