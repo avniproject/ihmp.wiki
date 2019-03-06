@@ -13,7 +13,7 @@
 
 **6.** [List of Pregnant Women](https://github.com/OpenCHS/ihmp/wiki/Home/_edit#list-of-pregnant-women)
 
- ## Census Report for IHMP
+## Census Report for IHMP
 **Purpose of the report:** This report is used to have a broad understanding of how the program is improving the KPIs of that area or currently what is the status of various health parameters in that area.
 
 **Title of Report in Metabase**: Census Report for IHMP
@@ -24,14 +24,12 @@
 |:--------|-----|
 |Indicator | Various indicators that needs to be tracked for a given population in a given time range|
 |Actual | Actual Number of the given indicator in the area in a given date range|
-|Expected|Expected value|
-|% Covered Actual Vs Expected| Percentage value of Actual and Expected|
+|Expected|Expected Number for that indicator in the area in a given date range (Mainly that is calculated based on the population)|
+|% Covered Actual Vs Expected| Percentage Coverage for each indicator in that area. % is calculated as ((Actual/Expected)*100)|
 
 **Filters:** PHC, Subcenter, Village, Name of ASHA, Filter between two dates
 
 **Logic for data:** The report uses aggregation per column and union for each rows.
-
-
 
 
  ## List of Post natal Mothers
