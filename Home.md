@@ -11,6 +11,8 @@
 
 **5.** [List of the women and their FP Status](https://github.com/OpenCHS/ihmp/wiki#list-of-the-women-and-their-fp-status)
 
+**6.** [List of Pregnant Women](https://github.com/OpenCHS/ihmp/wiki/Home/_edit#list-of-pregnant-women)
+
  ## Census Report for IHMP
 **Context / Purpose of the report:** This report is used to have a broad understanding of how the program is improving the KPIs of that area or currently what is the status of various health parameters in that area.
 
@@ -132,5 +134,34 @@
 |Remarks | Empty column|
 
 **Filters** : PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date, Current status
+
+
+ # List of Pregnant Women
+**Context / Purpose of the report**: To get the list of all the pregnant women currently enrolled in the program.
+
+**Title / Metabase Question name**: List of Pregnant Women.
+
+**Criteria / Logic for data**: All the women enrolled in the pregnancy program and pregnancy outcome encounter is not done.
+
+**Columns (along with logic for columns except the basic ones)** :
+
+|Column|Info|
+|:--------|-----|
+|PHC | Name of the PHC|
+|Subcenter | Name of the Subcenter|
+|Village | Name of the Village|
+|ASHA | Name of the Asha|
+|Name of pregnant woman | Name of the Women from Individual reg form|
+|House number | Household number from Individual reg form|
+|Month of gestation | Calculate month of gestation from LMP from enrollment form of Pregnancy program|
+|EDD | Estimated Date of Delivery from enrolment program|
+|Number of ANC done| Count of question `Whether antenatal examination done= YES` from the section Antenatal examination from all previous ‘ASHA ANC’ form.|
+|TT1 taken | Get this value when this is capture from ASHA VHND or ASHA ANC.|
+|Number of IFA consumed | SUM of all the IFA consumed from IFA consumed section of all previous “ASHA ANC” form.|
+|Any antenatal complication| From latest ASHA ANC form Pregnancy complication if question `Pregnancy complications` is other than NONE|
+|Taken treatment for complication| from latest ASHA ANC form Pregnancy complication answer of question `Whether antenatal examination done`|
+|Remarks | Empty column|
+
+**Filters** : PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date
 
 
