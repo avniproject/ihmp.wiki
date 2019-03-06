@@ -20,7 +20,7 @@
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |Indicator | Various indicators that need to be tracked for a given population in a given time range|
 |Actual | Actual Number of the given indicator in the area in a given date range|
@@ -42,7 +42,7 @@
 
 **Columns (along with logic for columns except for the basic ones):**
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |PHC | Name of the PHC|
 |Subcenter | Name of the Subcenter|
@@ -68,7 +68,7 @@
 
 **Columns (along with logic for columns except the basic ones)**: 
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |PHC | Name of the PHC|
 |Subcenter | Name of the Subcenter|
@@ -90,7 +90,7 @@
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |PHC | Name of the PHC|
 |Subcenter | Name of the Subcenter|
@@ -115,7 +115,7 @@
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |PHC | Name of the PHC|
 |Subcenter | Name of the Subcenter|
@@ -144,7 +144,7 @@
 
 **Columns (along with logic for columns except the basic ones)** :
 
-|Column|Info|
+|Column|Description|
 |:--------|-----|
 |PHC | Name of the PHC|
 |Subcenter | Name of the Subcenter|
