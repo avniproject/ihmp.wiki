@@ -27,7 +27,7 @@
 |Expected|Expected value|
 |% Covered Actual Vs Expected| Percentage value of Actual and Expected|
 
-**Filters**: PHC, Subcenter, Village, Name of ASHA, Filter between two dates
+**Filters:** PHC, Subcenter, Village, Name of ASHA, Filter between two dates
 
 **Logic for data:** The report uses aggregation per column and union for each rows.
 
@@ -41,7 +41,7 @@
 
 **Logic for data:** List of women with the delivery form filled and delivery date <= 48 days 
 
-**Columns (along with logic for columns except for the basic ones)**: 
+**Columns (along with logic for columns except for the basic ones):**
 
 |Column|Info|
 |:--------|-----|
@@ -61,13 +61,13 @@
 **Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates
 
  # List of the women who missed monthly periods
-**Context / Purpose of the report:** This report should have the list of all the women who have missed their periods in the given date range. 
+**Purpose of the report:** This report should have the list of all the women who have missed their periods in the given date range. 
 
 **Title of the Report in Metabase:** List of the women who missed monthly periods
 
 **Logic for data:** If the answer of question `Whether missed monthly periods` of *Monthly needs assessment* Form = YES
 
-**Columns:**
+**Columns (along with logic for columns except the basic ones)**: 
 
 |Column|Info|
 |:--------|-----|
@@ -79,17 +79,17 @@
 |House number | Household number from Individual reg form|
 |Remarks|Empty column|
 
-**Filters**: PHC, Subcenter, Village, ASHA. filter between two dates on need assessment encounter date
+**Filters:** PHC, Subcenter, Village, ASHA. filter between two dates on need assessment encounter date
 
 
  # List of Women with RTI Symptoms
-**Purpose of the report** : Show the list of Women with any kind of RTI symptoms.
+**Purpose of the report:** Show the list of Women with any kind of RTI symptoms.
 
-**Title of the Report in Metabase** :  List of Women with RTI Symptoms
+**Title of the Report in Metabase:** List of Women with RTI Symptoms
 
 **Logic for the data** : If woman has reported any RTI symptom during the monthly need assessment form (monthly visit), then the woman will show in the list. (We will consider the latest Monthly visit during the date range selected)
 
-**Columns (along with logic for columns except the basic ones)**: 
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Info|
 |:--------|-----|
@@ -104,17 +104,17 @@
 |Cured | Whether the symptoms are cured by the treatment (Yes/No)|
 |Remarks | Empty column (User can put any remark in this column)|
 
-**Filters**: PHC, Subcenter, Village, ASHA, Filter between two dates(Untill unless user will apply the date filters, data will not be shown)
+**Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates(Untill unless user will apply the date filters, data will not be shown)
 
 
  # List of the women and their FP Status
-**Context / Purpose of the report**: To get the list of all the women eligible for Family Planing
+**Purpose of the report:** To get the list of all the women eligible for Family Planing
 
-**Title / Metabase Question name**: List of Women and their Family Planing status.
+**Title of the report in the Metabase:** List of Women and their Family Planing status.
 
-**Criteria / Logic for data**:  List of all the women with family planning section asked in monthly need assessment form. 
+**Logic for data:**  List of all the women with family planning section asked in monthly need assessment form. 
 
-**Columns (along with logic for columns except the basic ones)** :
+**Columns (along with logic for columns except the basic ones):**
 
 |Column|Info|
 |:--------|-----|
@@ -133,15 +133,15 @@
 |date of last pregnancy outcome | Enrolment form of EC|
 |Remarks | Empty column|
 
-**Filters** : PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date, Current status
+**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date, Current status
 
 
  # List of Pregnant Women
-**Context / Purpose of the report**: To get the list of all the pregnant women currently enrolled in the program.
+**Purpose of the report**: To get the list of all the pregnant women currently enrolled in the program.
 
-**Title / Metabase Question name**: List of Pregnant Women.
+**Title of the report in Metabase**: List of Pregnant Women.
 
-**Criteria / Logic for data**: All the women enrolled in the pregnancy program and pregnancy outcome encounter is not done.
+**Logic for data**: All the women enrolled in the pregnancy program and pregnancy outcome encounter is not done.
 
 **Columns (along with logic for columns except the basic ones)** :
 
@@ -162,6 +162,6 @@
 |Taken treatment for complication| from latest ASHA ANC form Pregnancy complication answer of question `Whether antenatal examination done`|
 |Remarks | Empty column|
 
-**Filters** : PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date
+**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates on need assessment encounter date
 
 
