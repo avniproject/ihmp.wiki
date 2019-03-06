@@ -96,13 +96,13 @@
 |Village | Name of the Village|
 |ASHA | Name of the Asha|
 |Name of Women | Name of the Women from Individual reg form|
-|House number | Household number from Individual reg form|
-|RTI symptom reported | Symptoms of RTI|
-|Taken treatment for RTI | Whether any treatment taken|
-|Cured | Whether cured by the treatment|
-|Remarks | Empty column|
+|House number | Household number of Woman|
+|RTI symptom reported | Symptoms of RTI reported by ASHA|
+|Taken treatment for RTI | Whether any treatment taken (Yes/NO)|
+|Cured | Whether the symptoms are cured by the treatment (Yes/No)|
+|Remarks | Empty column (User can put any remark in this column)|
 
-**Filters**: PHC, Subcenter, Village, ASHA, Filter between two dates
+**Filters**: PHC, Subcenter, Village, ASHA, Filter between two dates(Untill unless user will apply the date filters, data will not be shown)
 
 
  # List of the women and their FP Status
