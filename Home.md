@@ -14,9 +14,9 @@
 **6.** [List of Pregnant Women](https://github.com/OpenCHS/ihmp/wiki/Home/_edit#list-of-pregnant-women)
 
  ## Census Report for IHMP
-**Context / Purpose of the report:** This report is used to have a broad understanding of how the program is improving the KPIs of that area or currently what is the status of various health parameters in that area.
+**Purpose of the report:** This report is used to have a broad understanding of how the program is improving the KPIs of that area or currently what is the status of various health parameters in that area.
 
-**Title / Metabase Question name**: Census Report for IHMP
+**Title of Report in Metabase**: Census Report for IHMP
 
 **Columns (along with logic for columns except for the basic ones)**: 
 
@@ -29,13 +29,13 @@
 
 **Filters**: PHC, Subcenter, Village, Name of ASHA, Filter between two dates
 
-**Criteria / Logic for data**: The report uses aggregation per column and union for each rows.
+**Logic for data**: The report uses aggregation per column and union for each rows.
 
 
 
 
  ## List of Post natal Mothers
-**Context / Purpose of the report** : 
+**Purpose of the report** : 
 
 **Title / Metabase Question name**: List of Post natal Mothers
 
