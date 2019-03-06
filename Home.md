@@ -57,7 +57,7 @@
 |Any postnatal complication | from recent mother PNC form (If any question has identified any complication from Danger sign Section)|
 |Taken treatment for complication | If there is any complication to the mother during PNC period then whether she has taken any treatment for that. The Value (Yes/No) will come in this column.|
 
-**Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates (Untill unless user will apply the date filters, data will not be shown)
+**Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates (Until unless user will apply the date filters, data will not be shown)
 
  # List of the women who missed monthly periods
 **Purpose of the report:** This report should have the list of all the women who have missed their periods in the given date range. 
@@ -78,7 +78,7 @@
 |House number | Household number of the Woman|
 |Remarks|Empty column (User can put any remark in this column)|
 
-**Filters:** PHC, Subcenter, Village, ASHA. filter between two dates on need assessment encounter date
+**Filters:** PHC, Subcenter, Village, ASHA. filter between two dates on need assessment encounter date (Until unless user will apply the date filters, data will not be shown)
 
 
  # List of Women with RTI Symptoms
@@ -86,7 +86,7 @@
 
 **Title of the Report in Metabase:** [List of Women with RTI Symptoms](https://reporting.openchs.org/question/308)
 
-**Logic for the data** : If woman has reported any RTI symptom during the monthly need assessment form (monthly visit), then the woman will show in the list. (We will consider the latest Monthly visit during the date range selected)
+**Logic for the data:** If the woman has reported any RTI symptom during the monthly need assessment form (monthly visit), then the woman will show in the list. (We will consider the latest Monthly visit during the date range selected)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -103,7 +103,7 @@
 |Cured | Whether the symptoms are cured by the treatment (Yes/No)|
 |Remarks | Empty column (User can put any remark in this column)|
 
-**Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates(Untill unless user will apply the date filters, data will not be shown)
+**Filters:** PHC, Subcenter, Village, ASHA, Filter between two dates(Until unless user will apply the date filters, data will not be shown)
 
 
  # List of the women and their FP Status
@@ -111,7 +111,7 @@
 
 **Title of the report in the Metabase:** [List of Women and their Family Planning status.](https://reporting.openchs.org/question/311)
 
-**Logic for data:**  List of all the women with family planning section asked in monthly need assessment form. 
+**Logic for data:**  List of all the women with family planning information. (from recent visit of monthly need assessment form.)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -121,26 +121,25 @@
 |Subcenter | Name of the Subcenter|
 |Village | Name of the Village|
 |ASHA | Name of the Asha|
-|Name of Women | Name of the Women from Individual reg form|
-|House number | Household number from Individual reg form|
+|Name of Women | Name of the Women |
+|House number | Household number of Woman|
 |Current Status | User/Non-User/Desire to use (from monthly need assessment form – recent visit)|
 |Family Method used by woman | from monthly need assessment form – recent visit (In case current status  – User)
 |FP method desire to use | from monthly need assessment form – recent visit (In case current status  – Desire to Use) (Answer to question ‘What FP method would she like to use?’)|
-|Duration of Use (Months) | Answer of question 3 from monthly need assessment form – recent visit (In case current status  – User)|
-|No of Children - Girl | Enrolment form of EC|
-|No of Children - Boy | Enrolment form of EC|
-|date of last pregnancy outcome | Enrolment form of EC|
+|Duration of Use (Months) | From how many months the woman is using the particular family planning method. form – recent visit (In case current status  – User)|
+|No of Children - Girl | Number of girl child of the woman (from Enrolment form of EC)|
+|No of Children - Boy | Number of boy child of the woman (from Enrolment form of EC)|
+|date of last pregnancy outcome | When the last pregnancy ended for the woman. (from Enrolment form of EC)|
 |Remarks | Empty column (User can put any remark in this column)|
 
-**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates 
-
+**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates (Until unless user will apply the date filters, data will not be shown)
 
  # List of Pregnant Women
 **Purpose of the report**: To get the list of all the pregnant women currently enrolled in the program.
 
 **Title of the report in Metabase**: [List of Pregnant Women.](https://reporting.openchs.org/question/312)
 
-**Logic for data**: All the women enrolled in the pregnancy program and pregnancy outcome encounter is not done.
+**Logic for data:** All the women enrolled in the pregnancy program and pregnancy outcome encounter (Delivery/Abortion) is not done.
 
 **Columns (along with logic for columns except the basic ones)** :
 
@@ -150,15 +149,15 @@
 |Subcenter | Name of the Subcenter|
 |Village | Name of the Village|
 |ASHA | Name of the Asha|
-|Name of pregnant woman | Name of the Women from Individual reg form|
-|House number | Household number from Individual reg form|
-|Month of gestation | Calculate month of gestation from LMP from enrollment form of Pregnancy program|
-|EDD | Estimated Date of Delivery from enrolment program|
-|Number of ANC done| Count of question `Whether antenatal examination done= YES` from the section Antenatal examination from all previous ‘ASHA ANC’ form.|
+|Name of pregnant woman | Name of the Women |
+|House number | Household number of Mother|
+|Month of gestation | Month of pregnancy (Calculate month of gestation from LMP from enrollment form of Pregnancy program)|
+|EDD | Estimated Date of Delivery (from enrolment program)|
+|Number of ANC done| Count of the question `Whether antenatal examination done= YES` from the section Antenatal examination from all previous ‘ASHA ANC’ form.|
 |TT1 taken | Get this value when this is capture from ASHA VHND or ASHA ANC.|
 |Number of IFA consumed | SUM of all the IFA consumed from IFA consumed section of all previous “ASHA ANC” form.|
 |Any antenatal complication| From latest ASHA ANC form Pregnancy complication if question `Pregnancy complications` is other than NONE|
 |Taken treatment for complication| from latest ASHA ANC form Pregnancy complication answer of question `Whether antenatal examination done`|
 |Remarks | Empty column (User can put any remark in this column)|
 
-**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates 
+**Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates (Until unless user will apply the date filters, data will not be shown)
