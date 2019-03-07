@@ -38,7 +38,7 @@
 
 **Title of the report in the Metabase:** [List of Post-natal mothers](https://reporting.openchs.org/question/309)
 
-**Logic for data:** List of women with the delivery form filled and delivery date <= 48 days. Women who are exited from the program will not be there in the list.  
+**Logic for data:** List of women with the delivery form filled and delivery date <= 48 days. Exited women will also show in this reort if the visit is done during selected date range.
 
 **Columns (along with logic for columns except for the basic ones):**
 
@@ -64,7 +64,7 @@
 
 **Title of the Report in Metabase:** [List of the women who missed monthly periods](https://reporting.openchs.org/question/307)
 
-**Logic for data:** If the answer of question `Whether missed monthly periods` of *Monthly needs assessment* Form = YES. (We will consider the latest Monthly visit during the date range selected). Women who are exited from the program will not be there in the list.
+**Logic for data:** If the answer of question `Whether missed monthly periods` of *Monthly needs assessment* Form = YES. (We will consider the latest Monthly visit during the date range selected). Exited women will also show in this reort if the visit is done during selected date range.
 
 **Columns (along with logic for columns except the basic ones)**: 
 
@@ -86,7 +86,7 @@
 
 **Title of the Report in Metabase:** [List of Women with RTI Symptoms](https://reporting.openchs.org/question/308)
 
-**Logic for the data:** If the woman has reported any RTI symptom during the monthly need assessment form (monthly visit), then the woman will show in the list. (We will consider the latest Monthly visit during the date range selected). Women who are exited from the program will not be there in the list.
+**Logic for the data:** If the woman has reported any RTI symptom during the monthly need assessment form (monthly visit), then the woman will show in the list. (We will consider the latest Monthly visit during the date range selected). Exited women will also show in this reort if the visit is done during selected date range.
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -111,7 +111,7 @@
 
 **Title of the report in the Metabase:** [List of Women and their Family Planning status.](https://reporting.openchs.org/question/311)
 
-**Logic for data:**  List of all the women with family planning information. (from recent visit of monthly need assessment form). Women who are exited from the program will not be there in the list.
+**Logic for data:**  List of all the women with family planning information. (from recent visit of monthly need assessment form). Exited women will also show in this reort if the visit is done during selected date range.
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -139,7 +139,7 @@
 
 **Title of the report in Metabase**: [List of Pregnant Women.](https://reporting.openchs.org/question/312)
 
-**Logic for data:** All the women enrolled in the pregnancy program and pregnancy outcome encounter (Delivery/Abortion) is not done. Women who are exited from the program will not be there in the list. 
+**Logic for data:** All the women enrolled in the pregnancy program and pregnancy outcome encounter (Delivery/Abortion) is not done. Exited women will also show in this reort if the visit is done during selected date range.
 
 **Columns (along with logic for columns except the basic ones)** :
 
