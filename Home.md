@@ -161,3 +161,33 @@
 |Remarks | Empty column (User can put any remark in this column)|
 
 **Filters:** PHC, Subcenter, Village, Slum, ASHA, filter between two dates (Until unless user will apply the date filters, data will not be shown)
+
+
+# List of Neo-natal Children
+**Purpose of the report**: List of currently neonatal children in the system and user should be able to filter by LBW children.
+
+**Title of the report in Metabase**: [List of Neo-natal Children](https://reporting.openchs.org/question/376)
+
+**Logic for data:** All the children enrolled in the child program and age <= 28 days.
+
+**Columns (along with logic for columns except the basic ones)** :
+
+|Column|Description|
+|:--------|-----|
+|PHC | Name of the PHC|
+|Subcenter | Name of the Subcenter|
+|Village | Name of the Village|
+|ASHA | Name of the Asha|
+|Name of Neonates | Name of individuals from the registration form|
+|Name of mother | Name of mother of that child if the mother is added as relative|
+|House number | House number from registration form|
+|Date of birth | DOB from Registration form|
+|Birth weight | from the birth form|
+|Any neonatal complication | from recent Neonatal form|
+|Taken Treatment for complication | from recent Neonatal form|
+|Whether using thermal bags/blanket |  from Neonatal form. if question “What did you do to keep your baby warm within the first 7 days of birth?” is selected the option THERMAL BAG.|
+|Child suffering from Diarrhoea | from recent Neonatal form|
+|taken treatment for diarrohea | from the recent neonatal form (Answer of question 15.)|
+|Remarks | Empty column|
+
+**Filters:** PHC, Subcenter, Village, ASHA. filter between two dates (Until unless user will apply the date filters, data will not be shown), Low weight Birth (filter options, All, YES, NO) 
