@@ -184,12 +184,12 @@
 |Name of mother | Name of mother of that child if the mother is added as relative|
 |House number | House number from registration form|
 |Date of birth | DOB from Registration form|
-|Birth weight | from the birth form|
-|Any neonatal complication | from recent Neonatal form|
-|Taken Treatment for complication | from recent Neonatal form|
-|Whether using thermal bags/blanket |  from Neonatal form. if question “What did you do to keep your baby warm within the first 7 days of birth?” is selected the option THERMAL BAG.|
-|Child suffering from Diarrhoea | from recent Neonatal form|
-|taken treatment for diarrohea | from the recent neonatal form (Answer of question 15.)|
+|Birth weight | Birth weight from the birth form|
+|Any neonatal complication | From recent Neonatal form|
+|Taken Treatment for complication | From recent Neonatal form|
+|Whether using thermal bags/blanket |  From Neonatal form. if question “What did you do to keep your baby warm within the first 7 days of birth?” is selected the option THERMAL BAG.|
+|Child suffering from Diarrhoea | From recent Neonatal form|
+|taken treatment for diarrohea | From the recent neonatal form (Answer of question 15.)|
 |Remarks | Empty column|
 
 **Filters:** PHC, Subcenter, Village, ASHA. filter between two dates (Until unless user will apply the date filters, data will not be shown), Low weight Birth (filter options, All, YES, NO) 
