@@ -13,6 +13,8 @@
 
 **6.** [List of Pregnant Women](https://github.com/OpenCHS/ihmp/wiki/Home/#list-of-pregnant-women)
 
+**7.** [List of Neo-natal Children](https://github.com/OpenCHS/ihmp/wiki/Home/#list-of-neo-natal-children)
+
 ## Census Report for IHMP
 **Purpose of the report:** This report is used to have a broad understanding of how the program is improving the KPIs of that area or currently what is the status of various health parameters in that area.
 
