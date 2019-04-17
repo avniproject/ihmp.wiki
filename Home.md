@@ -168,7 +168,7 @@
 
 
 # List of Neo-natal Children
-**Purpose of the report**: List of currently neonatal children in the system and user should be able to filter by LBW children.
+**Purpose of the report**: List of all currently enrolled neonatal children in the system.
 
 **Title of the report in Metabase**: [List of Neo-natal Children](https://reporting.openchs.org/question/376)
 
@@ -194,7 +194,7 @@
 |taken treatment for diarrohea | From the recent neonatal form (Answer of question 15.)|
 |Remarks | Empty column|
 
-**Filters:** PHC, Subcenter, Village, ASHA. filter between two dates (Until unless user will apply the date filters, data will not be shown), Low weight Birth (filter options, All, YES, NO) 
+**Filters:** PHC, Subcenter, Village, ASHA. filter between two dates (Until unless user will apply the date filters, data will not be shown).
 
 
 # Monthly Progress Report
