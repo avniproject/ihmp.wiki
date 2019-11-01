@@ -10,7 +10,7 @@ Visit schedule works as follow:
 |ANC VHND Follow up|Scheduled on the date provided by User||Schedule Next visit on the date given by user|NA|
 |Abortion|NA|NA|NA|Schedule Abortion followup|
 |Delivery|NA|NA|NA|Schedule PNC Visit|
-|Abortion Followup|1st Vist - After 7 days of ABortion <br/> 2nd Visit - After 10 days of 1st Visit|1st Visit - 8 days <br/> 2nd Visit - 11 days||NA|
+|Abortion Followup|1st Vist - After 7 days of Abortion <br/> 2nd Visit - After 10 days of 1st Visit|1st Visit - 8 days <br/> 2nd Visit - 11 days||NA|
 |PNC||||NA|
 |Nutritional status and Morbidity|||||
 |Census|NA|NA|NA|Nothing|
